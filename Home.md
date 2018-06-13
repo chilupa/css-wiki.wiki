@@ -36,3 +36,23 @@ In this scenario, the `h1` text color is **Orange**. The order of declaration of
 <h1 id="orange-text" class="pink-text blue-text">Hello World!</h1>
 ```
 
+***
+
+### Overriding CSS styles with `inline` style: 
+In this scenario, the `h1` text color turns **White** since we declared `in-line` style to that elememt. 
+
+```
+<style>
+  .pink-text {
+    color: pink;
+  }
+  .blue-text {
+    color: blue;
+  }
+  .orange-text {
+   color: orange;
+  }
+</style>
+
+<h1 id="orange-text" style="color: white;" class="pink-text blue-text">Hello World!</h1>
+```
