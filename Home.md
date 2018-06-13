@@ -1,0 +1,38 @@
+### Overriding of CSS `class`es: 
+
+Order of declaration of class matters. Consider the below example, the h1 element turns **blue** since the class `.blue-text` was declared after the `.pink-text` class. 
+
+```
+<style>
+  .pink-text {
+    color: pink;
+  }
+  .blue-text {
+    color: blue;
+  }
+</style>
+
+<h1 class="pink-text blue-text">Hello World!</h1>
+```
+
+***
+
+### Overriding of `id` over `class`es: 
+In this scenario, the `h1` text color is **Orange**. The order of declaration of classes doesn't matter. The `id` takes over precedence. 
+
+```
+<style>
+  .pink-text {
+    color: pink;
+  }
+  .blue-text {
+    color: blue;
+  }
+  .orange-text {
+   color: orange;
+  }
+</style>
+
+<h1 id="orange-text" class="pink-text blue-text">Hello World!</h1>
+```
+
