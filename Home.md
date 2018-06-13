@@ -56,3 +56,21 @@ In this scenario, the `h1` text color turns **White** since we declared `inline`
 
 <h1 id="orange-text" style="color: white;" class="pink-text blue-text">Hello World!</h1>
 ```
+
+styles with !important declaration cannot be overridden. 
+
+```
+<style>
+  .pink-text {
+    color: pink;
+  }
+  .blue-text {
+    color: blue !important;
+  }
+  .orange-text {
+   color: orange;
+  }
+</style>
+
+<h1 id="orange-text" style="color: white;" class="pink-text blue-text">Hello World!</h1>
+```
