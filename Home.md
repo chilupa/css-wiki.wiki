@@ -39,7 +39,7 @@ In this scenario, the `h1` text color is **Orange**. The order of declaration of
 ***
 
 ### Overriding CSS styles with `inline` style: 
-In this scenario, the `h1` text color turns **White** since we declared `in-line` style to that elememt. 
+In this scenario, the `h1` text color turns **White** since we declared `inline` style to that elememt. `inline` style element overrides all the CSS declarations in the `<style>` element
 
 ```
 <style>
